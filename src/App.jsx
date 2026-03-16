@@ -31,190 +31,196 @@ const INITIAL_ATTRIBUTES = [
 ];
 const TEAM_COLOR_PRESETS = {
   Cardinals: {
-    primary: "from-red-700/30 to-black/20",
+    primary: "bg-red-500/50",
     chip: "text-red-100",
     glow: "border-red-400/20 bg-red-500/10",
     button: "hover:border-red-300/30",
   },
   Falcons: {
-    primary: "from-red-600/30 to-black/20",
+    primary: "bg-red-500/50",
     chip: "text-red-100",
     glow: "border-red-400/20 bg-red-500/10",
     button: "hover:border-red-300/30",
   },
   Ravens: {
-    primary: "from-purple-600/30 to-black/20",
+    primary: "bg-purple-600/50",
     chip: "text-purple-100",
     glow: "border-purple-400/20 bg-purple-500/10",
     button: "hover:border-purple-300/30",
   },
   Bills: {
-    primary: "from-blue-700/30 to-red-400/20",
+    primary: "bg-blue-600/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Panthers: {
-    primary: "from-sky-500/30 to-black/20",
+    primary: "bg-sky-600/50",
     chip: "text-sky-100",
     glow: "border-sky-400/20 bg-sky-500/10",
     button: "hover:border-sky-300/30",
   },
   Bears: {
-    primary: "from-orange-500/30 to-navy-700/20",
+    primary: "bg-orange-600/50",
     chip: "text-orange-100",
     glow: "border-orange-400/20 bg-orange-500/10",
     button: "hover:border-orange-300/30",
   },
   Bengals: {
-    primary: "from-orange-500/30 to-black/20",
+    primary: "bg-orange-600/50",
     chip: "text-orange-100",
     glow: "border-orange-400/20 bg-orange-500/10",
     button: "hover:border-orange-300/30",
   },
   Browns: {
-    primary: "from-orange-700/30 to-brown-700/20",
+    primary: "bg-orange-600/50",
     chip: "text-orange-100",
     glow: "border-orange-400/20 bg-orange-500/10",
     button: "hover:border-orange-300/30",
   },
   Cowboys: {
-    primary: "from-blue-700/30 to-slate-300/20",
+    primary: "bg-blue-600/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Broncos: {
-    primary: "from-orange-600/30 to-blue-400/20",
+    primary: "bg-orange-500/50",
     chip: "text-orange-100",
     glow: "border-orange-400/20 bg-orange-500/10",
     button: "hover:border-orange-300/30",
   },
   Lions: {
-    primary: "from-blue-600/30 to-slate-300/20",
+    primary: "bg-blue-500/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Packers: {
-    primary: "from-emerald-800/30 to-yellow-400/20",
+    primary: "bg-emerald-800/50",
     chip: "text-emerald-100",
     glow: "border-emerald-400/20 bg-emerald-500/10",
     button: "hover:border-emerald-300/30",
   },
   Texans: {
-    primary: "from-slate-500/30 to-red-600/20",
-    chip: "text-slate-100",
-    glow: "border-slate-300/20 bg-slate-400/10",
-    button: "hover:border-slate-300/30",
+    primary: "bg-blue-800/35",
+    chip: "text-blue-100",
+    glow: "border-red-400/20 bg-red-500/10",
+    button: "hover:border-red-300/30",
   },
   Colts: {
-    primary: "from-blue-600/30 to-white/20",
+    primary: "bg-blue-600/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Jaguars: {
-    primary: "from-teal-600/30 to-black/20",
+    primary: "bg-teal-600/50",
     chip: "text-teal-100",
     glow: "border-teal-400/20 bg-teal-500/10",
     button: "hover:border-teal-300/30",
   },
   Chiefs: {
-    primary: "from-red-600/30 to-yellow-300/20",
+    primary: "bg-red-600/50",
     chip: "text-red-100",
     glow: "border-red-400/20 bg-red-500/10",
     button: "hover:border-red-300/30",
   },
   Raiders: {
-    primary: "from-slate-700/30 to-black/20",
+    primary: "bg-slate-500/60",
     chip: "text-slate-100",
     glow: "border-slate-400/20 bg-slate-500/10",
     button: "hover:border-slate-300/30",
   },
   Chargers: {
-    primary: "from-sky-500/30 to-yellow-300/20",
+    primary: "bg-sky-500/50",
     chip: "text-sky-100",
     glow: "border-sky-400/20 bg-sky-500/10",
     button: "hover:border-sky-300/30",
   },
   Rams: {
-    primary: "from-blue-600/30 to-yellow-300/20",
+    primary: "bg-blue-600/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Dolphins: {
-    primary: "from-cyan-500/30 to-orange-400/20",
+    primary: "bg-cyan-500/50",
     chip: "text-cyan-100",
     glow: "border-cyan-400/20 bg-cyan-500/10",
     button: "hover:border-cyan-300/30",
   },
   Vikings: {
-    primary: "from-purple-600/30 to-yellow-300/20",
+    primary: "bg-purple-600/50",
     chip: "text-purple-100",
     glow: "border-purple-400/20 bg-purple-500/10",
     button: "hover:border-purple-300/30",
   },
   Patriots: {
-    primary: "from-blue-700/30 to-red-400/20",
+    primary: "bg-blue-700/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Saints: {
-    primary: "from-yellow-500/30 to-black/20",
+    primary: "bg-yellow-500/45",
     chip: "text-yellow-100",
     glow: "border-yellow-400/20 bg-yellow-500/10",
     button: "hover:border-yellow-300/30",
   },
   Giants: {
-    primary: "from-blue-700/30 to-red-400/20",
+    primary: "bg-blue-700/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Jets: {
-    primary: "from-emerald-700/30 to-slate-300/20",
+    primary: "bg-emerald-700/50",
     chip: "text-emerald-100",
     glow: "border-emerald-400/20 bg-emerald-500/10",
     button: "hover:border-emerald-300/30",
   },
   Eagles: {
-    primary: "from-emerald-700/30 to-slate-300/20",
+    primary: "bg-emerald-500/50",
     chip: "text-emerald-100",
     glow: "border-emerald-400/20 bg-emerald-500/10",
     button: "hover:border-emerald-300/30",
   },
   Steelers: {
-    primary: "from-yellow-500/30 to-black/20",
+    primary: "bg-yellow-700/50",
     chip: "text-yellow-100",
     glow: "border-yellow-400/20 bg-yellow-500/10",
     button: "hover:border-yellow-300/30",
   },
   Seahawks: {
-    primary: "from-blue-800/30 to-emerald-400/20",
+    primary: "bg-blue-800/50",
     chip: "text-blue-100",
     glow: "border-blue-400/20 bg-blue-500/10",
     button: "hover:border-blue-300/30",
   },
   Buccaneers: {
-    primary: "from-red-700/30 to-slate-300/20",
+    primary: "bg-red-700/50",
     chip: "text-red-100",
     glow: "border-red-400/20 bg-red-500/10",
     button: "hover:border-red-300/30",
   },
   Titans: {
-    primary: "from-sky-600/30 to-red-400/20",
+    primary: "bg-sky-600/50",
     chip: "text-sky-100",
     glow: "border-sky-400/20 bg-sky-500/10",
     button: "hover:border-sky-300/30",
   },
   Commanders: {
-    primary: "from-red-700/30 to-yellow-400/20",
+    primary: "bg-red-600/50",
     chip: "text-red-100",
     glow: "border-red-400/20 bg-red-500/10",
     button: "hover:border-red-300/30",
+  },
+  Niners: {
+    primary: "bg-red-700/50",
+    chip: "text-yellow-100",
+    glow: "border-yellow-400/20 bg-yellow-500/10",
+    button: "hover:border-yellow-300/30",
   },
 };
 const ATTRIBUTE_ICONS = {
@@ -235,31 +241,32 @@ const QB_RARITY_STYLES = {
   common: {
     badge: "bg-slate-400/20 text-slate-200 border-slate-300/30",
     glow: "",
-    border: "border-white/10",
+    border: "border-3 border-white/10",
     smoke: "",
   },
 
   rare: {
     badge: "bg-blue-500/20 text-blue-300 border-blue-400/30",
-    glow: "shadow-[0_0_30px_rgba(59,130,246,0.35)]",
-    border: "border-blue-300 ring-2 ring-blue-400/40",
-    smoke: "bg-blue-400/20",
+    glow: "rarity-pulse",
+    border: "border-3 border-blue-300 ring-2 ring-blue-400/40",
+    smoke: "bg-blue-200/5",
   },
 
   elite: {
     badge: "bg-purple-500/20 text-purple-300 border-purple-400/30",
-    glow: "shadow-[0_0_34px_rgba(168,85,247,0.45)]",
-    border: "border-purple-300 ring-2 ring-purple-400/45",
-    smoke: "bg-purple-400/20",
+    glow: "elite-pulse",
+    border: "border-3 border-purple-300 ring-2 ring-purple-400/50",
+    smoke: "bg-purple-200/5",
   },
 
   legend: {
     badge: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
-    glow: "shadow-[0_0_60px_rgba(250,204,21,1)]",
-    border: "border-yellow-200 ring-2 ring-yellow-300/70",
-    smoke: "bg-yellow-300/20",
+    glow: "legend-pulse",
+    border: "border-3 border-yellow-200 ring-2 ring-yellow-300/70",
+    smoke: "bg-yellow-200/5",
   },
 };
+
 const FINAL_ARCHETYPE_BUCKETS = {
   power: {
     label: "Power",
@@ -625,12 +632,7 @@ const INITIAL_QB_POOL = [
     team: "Kansas City Chiefs",
     rarity: "elite",
     archetype: "Off-Script Genius",
-    teamColors: {
-      primary: "from-red-600/30 to-yellow-400/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Chiefs,
     traits: {
       "Arm Strength": "Impossible Angles",
       Accuracy: "Off-Platform Precision",
@@ -653,12 +655,7 @@ const INITIAL_QB_POOL = [
     team: "Buffalo Bills",
     rarity: "elite",
     archetype: "Power Playmaker",
-    teamColors: {
-      primary: "from-blue-700/30 to-red-400/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Bills,
     traits: {
       "Arm Strength": "Missile Arm",
       Accuracy: "Cross-Field Lasers",
@@ -677,16 +674,34 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Otto Graham",
+    team: "Cleveland Browns",
+    rarity: "legend",
+    archetype: "Championship Commander",
+    teamColors: TEAM_COLOR_PRESETS.Browns,
+    traits: {
+      "Arm Strength": "Classic Deep Ball",
+      Accuracy: "Field Precision",
+      Mobility: "Pocket Runner",
+      Awareness: "Strategic Genius",
+      "Clutch Gene": "Title Game Hero",
+      Leadership: "Dynasty Builder",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 95,
+      Mobility: 85,
+      Awareness: 97,
+      "Clutch Gene": 98,
+      Leadership: 98,
+    },
+  },
+  {
     name: "Lamar Jackson",
     team: "Baltimore Ravens",
     rarity: "elite",
     archetype: "Human Joystick",
-    teamColors: {
-      primary: "from-purple-600/30 to-black/20",
-      chip: "text-purple-100",
-      glow: "border-purple-400/20 bg-purple-500/10",
-      button: "hover:border-purple-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Ravens,
     traits: {
       "Arm Strength": "Live Arm",
       Accuracy: "Move-Throw Precision",
@@ -709,12 +724,7 @@ const INITIAL_QB_POOL = [
     team: "Cincinnati Bengals",
     rarity: "elite",
     archetype: "Ice-Cold Assassin",
-    teamColors: {
-      primary: "from-orange-500/30 to-white/10",
-      chip: "text-orange-100",
-      glow: "border-orange-400/20 bg-orange-500/10",
-      button: "hover:border-orange-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Bengals,
     traits: {
       "Arm Strength": "Drive Throws",
       Accuracy: "Elite Placement",
@@ -737,12 +747,7 @@ const INITIAL_QB_POOL = [
     team: "Los Angeles Chargers",
     rarity: "rare",
     archetype: "Prototype Cannon",
-    teamColors: {
-      primary: "from-sky-500/30 to-yellow-300/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Chargers,
     traits: {
       "Arm Strength": "Laser Cannon",
       Accuracy: "Drive Placement",
@@ -761,16 +766,34 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Fran Tarkenton",
+    team: "Minnesota Vikings",
+    rarity: "legend",
+    archetype: "Scrambling Playmaker",
+    teamColors: TEAM_COLOR_PRESETS.Vikings,
+    traits: {
+      "Arm Strength": "Improvised Deep Ball",
+      Accuracy: "Moving Throws",
+      Mobility: "Escape Artist",
+      Awareness: "Field Vision",
+      "Clutch Gene": "Game Saver",
+      Leadership: "Team Captain",
+    },
+    ratings: {
+      "Arm Strength": 88,
+      Accuracy: 92,
+      Mobility: 94,
+      Awareness: 93,
+      "Clutch Gene": 94,
+      Leadership: 94,
+    },
+  },
+  {
     name: "Jalen Hurts",
     team: "Philadelphia Eagles",
     rarity: "rare",
     archetype: "Power Dual-Threat",
-    teamColors: {
-      primary: "from-emerald-700/30 to-slate-300/15",
-      chip: "text-emerald-100",
-      glow: "border-emerald-400/20 bg-emerald-500/10",
-      button: "hover:border-emerald-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Eagles,
     traits: {
       "Arm Strength": "Drive Ball",
       Accuracy: "Red-Zone Placement",
@@ -793,12 +816,7 @@ const INITIAL_QB_POOL = [
     team: "Houston Texans",
     rarity: "common",
     archetype: "Precision Thrower",
-    teamColors: {
-      primary: "from-slate-500/30 to-red-600/20",
-      chip: "text-slate-100",
-      glow: "border-slate-300/20 bg-slate-400/10",
-      button: "hover:border-slate-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Texans,
     traits: {
       "Arm Strength": "Easy RPMs",
       Accuracy: "Layered Placement",
@@ -821,12 +839,7 @@ const INITIAL_QB_POOL = [
     team: "San Francisco 49ers",
     rarity: "common",
     archetype: "System Surgeon",
-    teamColors: {
-      primary: "from-rose-700/30 to-amber-300/20",
-      chip: "text-rose-100",
-      glow: "border-rose-400/20 bg-rose-500/10",
-      button: "hover:border-rose-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Niners,
     traits: {
       "Arm Strength": "Quick Trigger",
       Accuracy: "Timing Precision",
@@ -872,12 +885,7 @@ const INITIAL_QB_POOL = [
     team: "Los Angeles Rams",
     rarity: "rare",
     archetype: "Veteran Gunslinger",
-    teamColors: {
-      primary: "from-blue-600/30 to-yellow-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Rams,
     traits: {
       "Arm Strength": "Sidearm Rocket",
       Accuracy: "Tight Window Darts",
@@ -900,12 +908,7 @@ const INITIAL_QB_POOL = [
     team: "Green Bay Packers",
     rarity: "common",
     archetype: "Emerging Playmaker",
-    teamColors: {
-      primary: "from-emerald-800/30 to-yellow-400/20",
-      chip: "text-emerald-100",
-      glow: "border-emerald-400/20 bg-emerald-500/10",
-      button: "hover:border-emerald-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Packers,
     traits: {
       "Arm Strength": "Effortless Velocity",
       Accuracy: "Confident Placement",
@@ -928,12 +931,7 @@ const INITIAL_QB_POOL = [
     team: "Arizona Cardinals",
     rarity: "common",
     archetype: "Electric Scrambler",
-    teamColors: {
-      primary: "from-red-700/30 to-slate-300/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Cardinals,
     traits: {
       "Arm Strength": "Quick Launch",
       Accuracy: "Deep Arc Touch",
@@ -956,12 +954,7 @@ const INITIAL_QB_POOL = [
     team: "Jacksonville Jaguars",
     rarity: "common",
     archetype: "Prototype Playmaker",
-    teamColors: {
-      primary: "from-teal-600/30 to-black/20",
-      chip: "text-teal-100",
-      glow: "border-teal-400/20 bg-teal-500/10",
-      button: "hover:border-teal-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Jaguars,
     traits: {
       "Arm Strength": "Smooth Velocity",
       Accuracy: "Deep Ball Touch",
@@ -984,12 +977,7 @@ const INITIAL_QB_POOL = [
     team: "Dallas Cowboys",
     rarity: "common",
     archetype: "Command Distributor",
-    teamColors: {
-      primary: "from-blue-700/30 to-slate-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Cowboys,
     traits: {
       "Arm Strength": "Drive Throws",
       Accuracy: "Timing Routes",
@@ -1031,16 +1019,34 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Aaron Rodgers",
+    team: "Green Bay Packers",
+    rarity: "legend",
+    archetype: "Playmaking Sniper",
+    teamColors: TEAM_COLOR_PRESETS.Packers,
+    traits: {
+      "Arm Strength": "Laser Release",
+      Accuracy: "Impossible Angles",
+      Mobility: "Pocket Escape",
+      Awareness: "Defensive Chessmaster",
+      "Clutch Gene": "Hail Mary Magic",
+      Leadership: "Calm Commander",
+    },
+    ratings: {
+      "Arm Strength": 96,
+      Accuracy: 98,
+      Mobility: 88,
+      Awareness: 96,
+      "Clutch Gene": 97,
+      Leadership: 94,
+    },
+  },
+  {
     name: "Jared Goff",
     team: "Detroit Lions",
     rarity: "common",
     archetype: "System Distributor",
-    teamColors: {
-      primary: "from-blue-600/30 to-slate-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Lions,
     traits: {
       "Arm Strength": "Clean Drive",
       Accuracy: "In-Structure Precision",
@@ -1063,12 +1069,7 @@ const INITIAL_QB_POOL = [
     team: "Tampa Bay Buccaneers",
     rarity: "common",
     archetype: "Fiery Competitor",
-    teamColors: {
-      primary: "from-red-700/30 to-slate-300/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Buccaneers,
     traits: {
       "Arm Strength": "Fastball Energy",
       Accuracy: "Rhythm Strikes",
@@ -1091,12 +1092,7 @@ const INITIAL_QB_POOL = [
     team: "Carolina Panthers",
     rarity: "common",
     archetype: "Creative Processor",
-    teamColors: {
-      primary: "from-sky-500/30 to-slate-300/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Panthers,
     traits: {
       "Arm Strength": "Quick Release",
       Accuracy: "Anticipation Throws",
@@ -1119,12 +1115,7 @@ const INITIAL_QB_POOL = [
     team: "Chicago Bears",
     rarity: "rare",
     archetype: "Creative Talent",
-    teamColors: {
-      primary: "from-orange-500/30 to-navy-700/20",
-      chip: "text-orange-100",
-      glow: "border-orange-400/20 bg-orange-500/10",
-      button: "hover:border-orange-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Bears,
     traits: {
       "Arm Strength": "Elastic Arm Talent",
       Accuracy: "Improvised Placement",
@@ -1147,12 +1138,7 @@ const INITIAL_QB_POOL = [
     team: "Washington Commanders",
     rarity: "rare",
     archetype: "Explosive Talent",
-    teamColors: {
-      primary: "from-red-700/30 to-yellow-400/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Commanders,
     traits: {
       "Arm Strength": "Deep Strike",
       Accuracy: "Move Throw Precision",
@@ -1175,12 +1161,7 @@ const INITIAL_QB_POOL = [
     team: "Denver Broncos",
     rarity: "rare",
     archetype: "Quick Distributor",
-    teamColors: {
-      primary: "from-orange-600/30 to-blue-400/20",
-      chip: "text-orange-100",
-      glow: "border-orange-400/20 bg-orange-500/10",
-      button: "hover:border-orange-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Broncos,
     traits: {
       "Arm Strength": "Quick Release",
       Accuracy: "Timing Throws",
@@ -1203,12 +1184,7 @@ const INITIAL_QB_POOL = [
     team: "New England Patriots",
     rarity: "rare",
     archetype: "Franchise Cannon",
-    teamColors: {
-      primary: "from-blue-700/30 to-red-400/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Patriots,
     traits: {
       "Arm Strength": "Elite Cannon",
       Accuracy: "Vertical Placement",
@@ -1231,12 +1207,7 @@ const INITIAL_QB_POOL = [
     team: "Atlanta Falcons",
     rarity: "common",
     archetype: "Lefty Deep Thrower",
-    teamColors: {
-      primary: "from-red-600/30 to-black/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Falcons,
     traits: {
       "Arm Strength": "Deep Launcher",
       Accuracy: "Vertical Darts",
@@ -1282,12 +1253,7 @@ const INITIAL_QB_POOL = [
     team: "New England Patriots",
     rarity: "legend",
     archetype: "The GOAT",
-    teamColors: {
-      primary: "from-blue-700/30 to-red-400/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Patriots,
     traits: {
       "Arm Strength": "Clutch Deep Ball",
       Accuracy: "Surgical Precision",
@@ -1306,16 +1272,57 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Tom Brady",
+    team: "Tampa Bay Buccaneers",
+    rarity: "legend",
+    archetype: "Veteran Champion",
+    teamColors: TEAM_COLOR_PRESETS.Buccaneers,
+    traits: {
+      "Arm Strength": "Deep Play Action",
+      Accuracy: "Surgical Throws",
+      Mobility: "Pocket Slide",
+      Awareness: "Defensive Mastermind",
+      "Clutch Gene": "Playoff Killer",
+      Leadership: "Seven Ring Leader",
+    },
+    ratings: {
+      "Arm Strength": 92,
+      Accuracy: 97,
+      Mobility: 70,
+      Awareness: 99,
+      "Clutch Gene": 99,
+      Leadership: 99,
+    },
+  },
+  {
+    name: "Michael Vick",
+    team: "Philadelphia Eagles",
+    rarity: "elite",
+    archetype: "Electric Dual Threat",
+    teamColors: TEAM_COLOR_PRESETS.Eagles,
+    traits: {
+      "Arm Strength": "Lefty Rocket",
+      Accuracy: "Deep Strike",
+      Mobility: "Lightning Scrambler",
+      Awareness: "Play Extender",
+      "Clutch Gene": "Highlight Creator",
+      Leadership: "Comeback Leader",
+    },
+    ratings: {
+      "Arm Strength": 95,
+      Accuracy: 90,
+      Mobility: 99,
+      Awareness: 89,
+      "Clutch Gene": 92,
+      Leadership: 90,
+    },
+  },
+  {
     name: "Peyton Manning",
     team: "Indianapolis Colts",
     rarity: "legend",
     archetype: "Field General",
-    teamColors: {
-      primary: "from-blue-600/30 to-white/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Colts,
     traits: {
       "Arm Strength": "Timing Velocity",
       Accuracy: "Route Anticipation",
@@ -1334,16 +1341,34 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Peyton Manning",
+    team: "Denver Broncos",
+    rarity: "legend",
+    archetype: "Offensive Conductor",
+    teamColors: TEAM_COLOR_PRESETS.Broncos,
+    traits: {
+      "Arm Strength": "No Huddle Cannon",
+      Accuracy: "Record Breaker",
+      Mobility: "Pocket Slide",
+      Awareness: "Playbook Mastermind",
+      "Clutch Gene": "Playoff Adjuster",
+      Leadership: "Hall of Fame Commander",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 98,
+      Mobility: 64,
+      Awareness: 99,
+      "Clutch Gene": 95,
+      Leadership: 98,
+    },
+  },
+  {
     name: "Joe Montana",
     team: "San Francisco 49ers",
     rarity: "legend",
     archetype: "Clutch Icon",
-    teamColors: {
-      primary: "from-rose-700/30 to-amber-400/20",
-      chip: "text-rose-100",
-      glow: "border-rose-400/20 bg-rose-500/10",
-      button: "hover:border-rose-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Niners,
     traits: {
       "Arm Strength": "Smooth Velocity",
       Accuracy: "Touch Passing",
@@ -1362,16 +1387,416 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Russell Wilson",
+    team: "Seattle Seahawks",
+    rarity: "elite",
+    archetype: "Scramble Playmaker",
+    teamColors: TEAM_COLOR_PRESETS.Seahawks,
+    traits: {
+      "Arm Strength": "Moon Ball",
+      Accuracy: "Deep Touch",
+      Mobility: "Escape Artist",
+      Awareness: "Play Extender",
+      "Clutch Gene": "Fourth Quarter Magic",
+      Leadership: "Locker Room Captain",
+    },
+    ratings: {
+      "Arm Strength": 92,
+      Accuracy: 94,
+      Mobility: 95,
+      Awareness: 93,
+      "Clutch Gene": 94,
+      Leadership: 95,
+    },
+  },
+  {
+    name: "Carson Palmer",
+    team: "Arizona Cardinals",
+    rarity: "elite",
+    archetype: "Vertical Distributor",
+    teamColors: TEAM_COLOR_PRESETS.Cardinals,
+    traits: {
+      "Arm Strength": "Deep Cannon",
+      Accuracy: "Sideline Precision",
+      Mobility: "Pocket Shift",
+      Awareness: "Coverage Reader",
+      "Clutch Gene": "Momentum Throws",
+      Leadership: "Veteran Voice",
+    },
+    ratings: {
+      "Arm Strength": 92,
+      Accuracy: 89,
+      Mobility: 68,
+      Awareness: 90,
+      "Clutch Gene": 88,
+      Leadership: 90,
+    },
+  },
+
+  {
+    name: "Carson Wentz",
+    team: "Philadelphia Eagles",
+    rarity: "elite",
+    archetype: "Playmaking QB",
+    teamColors: TEAM_COLOR_PRESETS.Eagles,
+    traits: {
+      "Arm Strength": "Laser Throws",
+      Accuracy: "Red Zone Precision",
+      Mobility: "Scramble Creator",
+      Awareness: "Pocket Vision",
+      "Clutch Gene": "Big Play Maker",
+      Leadership: "Team Leader",
+    },
+    ratings: {
+      "Arm Strength": 93,
+      Accuracy: 88,
+      Mobility: 87,
+      Awareness: 88,
+      "Clutch Gene": 90,
+      Leadership: 90,
+    },
+  },
+
+  {
+    name: "Joe Flacco",
+    team: "Baltimore Ravens",
+    rarity: "elite",
+    archetype: "Playoff Cannon",
+    teamColors: TEAM_COLOR_PRESETS.Ravens,
+    traits: {
+      "Arm Strength": "Deep Bomb",
+      Accuracy: "Playoff Precision",
+      Mobility: "Pocket Step",
+      Awareness: "Defense Reader",
+      "Clutch Gene": "January Joe",
+      Leadership: "Calm Commander",
+    },
+    ratings: {
+      "Arm Strength": 94,
+      Accuracy: 88,
+      Mobility: 66,
+      Awareness: 90,
+      "Clutch Gene": 95,
+      Leadership: 92,
+    },
+  },
+
+  {
+    name: "Drew Bledsoe",
+    team: "New England Patriots",
+    rarity: "rare",
+    archetype: "Pocket Cannon",
+    teamColors: TEAM_COLOR_PRESETS.Patriots,
+    traits: {
+      "Arm Strength": "Deep Cannon",
+      Accuracy: "Vertical Timing",
+      Mobility: "Pocket Anchor",
+      Awareness: "Coverage Scan",
+      "Clutch Gene": "Momentum Thrower",
+      Leadership: "Veteran Presence",
+    },
+    ratings: {
+      "Arm Strength": 94,
+      Accuracy: 86,
+      Mobility: 60,
+      Awareness: 86,
+      "Clutch Gene": 85,
+      Leadership: 88,
+    },
+  },
+
+  {
+    name: "Rich Gannon",
+    team: "Oakland Raiders",
+    rarity: "elite",
+    archetype: "West Coast Operator",
+    teamColors: TEAM_COLOR_PRESETS.Raiders,
+    traits: {
+      "Arm Strength": "Quick Trigger",
+      Accuracy: "Short Game Master",
+      Mobility: "Pocket Escape",
+      Awareness: "Defensive Decoder",
+      "Clutch Gene": "Drive Finisher",
+      Leadership: "Offense Leader",
+    },
+    ratings: {
+      "Arm Strength": 85,
+      Accuracy: 92,
+      Mobility: 80,
+      Awareness: 94,
+      "Clutch Gene": 90,
+      Leadership: 93,
+    },
+  },
+
+  {
+    name: "Boomer Esiason",
+    team: "Cincinnati Bengals",
+    rarity: "elite",
+    archetype: "Pocket Distributor",
+    teamColors: TEAM_COLOR_PRESETS.Bengals,
+    traits: {
+      "Arm Strength": "Deep Arc",
+      Accuracy: "Sideline Throws",
+      Mobility: "Pocket Slide",
+      Awareness: "Defense Reader",
+      "Clutch Gene": "Comeback Throws",
+      Leadership: "Veteran Voice",
+    },
+    ratings: {
+      "Arm Strength": 90,
+      Accuracy: 88,
+      Mobility: 70,
+      Awareness: 87,
+      "Clutch Gene": 88,
+      Leadership: 90,
+    },
+  },
+
+  {
+    name: "Joe Theismann",
+    team: "Washington Redskins",
+    rarity: "elite",
+    archetype: "Field General",
+    teamColors: TEAM_COLOR_PRESETS.Commanders,
+    traits: {
+      "Arm Strength": "Timing Throws",
+      Accuracy: "Short Precision",
+      Mobility: "Pocket Escape",
+      Awareness: "Coverage Master",
+      "Clutch Gene": "Big Game Driver",
+      Leadership: "Super Bowl Captain",
+    },
+    ratings: {
+      "Arm Strength": 88,
+      Accuracy: 90,
+      Mobility: 82,
+      Awareness: 91,
+      "Clutch Gene": 90,
+      Leadership: 92,
+    },
+  },
+
+  {
+    name: "Phil Simms",
+    team: "New York Giants",
+    rarity: "elite",
+    archetype: "Precision Passer",
+    teamColors: TEAM_COLOR_PRESETS.Giants,
+    traits: {
+      "Arm Strength": "Deep Timing",
+      Accuracy: "Super Bowl Precision",
+      Mobility: "Pocket Movement",
+      Awareness: "Defense Reader",
+      "Clutch Gene": "Championship Drive",
+      Leadership: "Locker Room Captain",
+    },
+    ratings: {
+      "Arm Strength": 90,
+      Accuracy: 92,
+      Mobility: 70,
+      Awareness: 91,
+      "Clutch Gene": 92,
+      Leadership: 92,
+    },
+  },
+
+  {
+    name: "Ken Anderson",
+    team: "Cincinnati Bengals",
+    rarity: "legend",
+    archetype: "Precision Distributor",
+    teamColors: TEAM_COLOR_PRESETS.Bengals,
+    traits: {
+      "Arm Strength": "Deep Timing",
+      Accuracy: "West Coast Precision",
+      Mobility: "Pocket Escape",
+      Awareness: "Coverage Genius",
+      "Clutch Gene": "Drive Finisher",
+      Leadership: "Team Captain",
+    },
+    ratings: {
+      "Arm Strength": 90,
+      Accuracy: 95,
+      Mobility: 80,
+      Awareness: 96,
+      "Clutch Gene": 92,
+      Leadership: 94,
+    },
+  },
+
+  {
+    name: "Bobby Layne",
+    team: "Detroit Lions",
+    rarity: "legend",
+    archetype: "Old School Gunslinger",
+    teamColors: TEAM_COLOR_PRESETS.Lions,
+    traits: {
+      "Arm Strength": "Vintage Cannon",
+      Accuracy: "Sideline Throws",
+      Mobility: "Pocket Roll",
+      Awareness: "Playmaker Vision",
+      "Clutch Gene": "Fourth Quarter Hero",
+      Leadership: "Dynasty Leader",
+    },
+    ratings: {
+      "Arm Strength": 93,
+      Accuracy: 90,
+      Mobility: 80,
+      Awareness: 91,
+      "Clutch Gene": 95,
+      Leadership: 96,
+    },
+  },
+
+  {
+    name: "Bob Griese",
+    team: "Miami Dolphins",
+    rarity: "legend",
+    archetype: "Game Manager",
+    teamColors: TEAM_COLOR_PRESETS.Dolphins,
+    traits: {
+      "Arm Strength": "Efficient Throws",
+      Accuracy: "Short Precision",
+      Mobility: "Pocket Movement",
+      Awareness: "Game Manager IQ",
+      "Clutch Gene": "Perfect Season Leader",
+      Leadership: "Calm Commander",
+    },
+    ratings: {
+      "Arm Strength": 85,
+      Accuracy: 92,
+      Mobility: 70,
+      Awareness: 94,
+      "Clutch Gene": 92,
+      Leadership: 95,
+    },
+  },
+
+  {
+    name: "Joe Namath",
+    team: "New York Jets",
+    rarity: "legend",
+    archetype: "Broadway Gunslinger",
+    teamColors: TEAM_COLOR_PRESETS.Jets,
+    traits: {
+      "Arm Strength": "Deep Broadway Bomb",
+      Accuracy: "Vertical Timing",
+      Mobility: "Pocket Roll",
+      Awareness: "Defensive Reader",
+      "Clutch Gene": "Super Bowl Guarantee",
+      Leadership: "Showtime Leader",
+    },
+    ratings: {
+      "Arm Strength": 95,
+      Accuracy: 88,
+      Mobility: 75,
+      Awareness: 90,
+      "Clutch Gene": 96,
+      Leadership: 95,
+    },
+  },
+
+  {
+    name: "Eli Manning",
+    team: "New York Giants",
+    rarity: "legend",
+    archetype: "Clutch Technician",
+    teamColors: TEAM_COLOR_PRESETS.Giants,
+    traits: {
+      "Arm Strength": "Deep Playoff Throws",
+      Accuracy: "Sideline Precision",
+      Mobility: "Pocket Escape",
+      Awareness: "Coverage Reader",
+      "Clutch Gene": "Patriot Slayer",
+      Leadership: "Calm Captain",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 89,
+      Mobility: 72,
+      Awareness: 90,
+      "Clutch Gene": 98,
+      Leadership: 94,
+    },
+  },
+
+  {
+    name: "Jim Kelly",
+    team: "Buffalo Bills",
+    rarity: "legend",
+    archetype: "No Huddle Commander",
+    teamColors: TEAM_COLOR_PRESETS.Bills,
+    traits: {
+      "Arm Strength": "Drive Thrower",
+      Accuracy: "Timing Master",
+      Mobility: "Pocket Shuffle",
+      Awareness: "Defense Commander",
+      "Clutch Gene": "Comeback Leader",
+      Leadership: "Huddle General",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 92,
+      Mobility: 74,
+      Awareness: 93,
+      "Clutch Gene": 90,
+      Leadership: 95,
+    },
+  },
+
+  {
+    name: "Troy Aikman",
+    team: "Dallas Cowboys",
+    rarity: "legend",
+    archetype: "Championship Distributor",
+    teamColors: TEAM_COLOR_PRESETS.Cowboys,
+    traits: {
+      "Arm Strength": "Deep Timing",
+      Accuracy: "Play Action Precision",
+      Mobility: "Pocket Shift",
+      Awareness: "Defense Reader",
+      "Clutch Gene": "Super Bowl Performer",
+      Leadership: "Dynasty Captain",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 94,
+      Mobility: 70,
+      Awareness: 93,
+      "Clutch Gene": 95,
+      Leadership: 96,
+    },
+  },
+  {
+    name: "John Elway",
+    team: "Denver Broncos",
+    rarity: "legend",
+    archetype: "Power Gunslinger",
+    teamColors: TEAM_COLOR_PRESETS.Broncos,
+    traits: {
+      "Arm Strength": "Rocket Launcher",
+      Accuracy: "Sideline Laser",
+      Mobility: "Scramble Hero",
+      Awareness: "Drive Commander",
+      "Clutch Gene": "Comeback King",
+      Leadership: "Hall of Fame Captain",
+    },
+    ratings: {
+      "Arm Strength": 99,
+      Accuracy: 92,
+      Mobility: 88,
+      Awareness: 95,
+      "Clutch Gene": 97,
+      Leadership: 96,
+    },
+  },
+  {
     name: "Dan Marino",
     team: "Miami Dolphins",
     rarity: "legend",
     archetype: "Pure Passer",
-    teamColors: {
-      primary: "from-cyan-500/30 to-orange-400/20",
-      chip: "text-cyan-100",
-      glow: "border-cyan-400/20 bg-cyan-500/10",
-      button: "hover:border-cyan-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Dolphins,
     traits: {
       "Arm Strength": "Lightning Release",
       Accuracy: "Laser Throws",
@@ -1394,12 +1819,7 @@ const INITIAL_QB_POOL = [
     team: "Denver Broncos",
     rarity: "legend",
     archetype: "Rocket Arm",
-    teamColors: {
-      primary: "from-orange-600/30 to-blue-400/20",
-      chip: "text-orange-100",
-      glow: "border-orange-400/20 bg-orange-500/10",
-      button: "hover:border-orange-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Broncos,
     traits: {
       "Arm Strength": "Cannon Arm",
       Accuracy: "Deep Strike",
@@ -1422,12 +1842,7 @@ const INITIAL_QB_POOL = [
     team: "San Francisco 49ers",
     rarity: "legend",
     archetype: "Dual-Threat Pioneer",
-    teamColors: {
-      primary: "from-rose-700/30 to-amber-400/20",
-      chip: "text-rose-100",
-      glow: "border-rose-400/20 bg-rose-500/10",
-      button: "hover:border-rose-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Niners,
     traits: {
       "Arm Strength": "Lefty Power",
       Accuracy: "On-the-Run Precision",
@@ -1450,12 +1865,7 @@ const INITIAL_QB_POOL = [
     team: "Green Bay Packers",
     rarity: "legend",
     archetype: "Gunslinger",
-    teamColors: {
-      primary: "from-emerald-800/30 to-yellow-400/20",
-      chip: "text-emerald-100",
-      glow: "border-emerald-400/20 bg-emerald-500/10",
-      button: "hover:border-emerald-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Packers,
     traits: {
       "Arm Strength": "Rocket Cannon",
       Accuracy: "Risky Darts",
@@ -1474,16 +1884,34 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Brett Favre",
+    team: "Minnesota Vikings",
+    rarity: "elite",
+    archetype: "Veteran Gunslinger",
+    teamColors: TEAM_COLOR_PRESETS.Vikings,
+    traits: {
+      "Arm Strength": "Veteran Cannon",
+      Accuracy: "Deep Sideline Throws",
+      Mobility: "Pocket Escape",
+      Awareness: "Coverage Experience",
+      "Clutch Gene": "Late Game Hero",
+      Leadership: "Veteran Leader",
+    },
+    ratings: {
+      "Arm Strength": 95,
+      Accuracy: 90,
+      Mobility: 75,
+      Awareness: 90,
+      "Clutch Gene": 92,
+      Leadership: 93,
+    },
+  },
+  {
     name: "Michael Vick",
     team: "Atlanta Falcons",
     rarity: "legend",
     archetype: "Electric Runner",
-    teamColors: {
-      primary: "from-red-600/30 to-black/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Falcons,
     traits: {
       "Arm Strength": "Deep Bomb",
       Accuracy: "Improvised Throws",
@@ -1506,12 +1934,7 @@ const INITIAL_QB_POOL = [
     team: "New Orleans Saints",
     rarity: "legend",
     archetype: "Precision Surgeon",
-    teamColors: {
-      primary: "from-yellow-500/30 to-black/20",
-      chip: "text-yellow-100",
-      glow: "border-yellow-400/20 bg-yellow-500/10",
-      button: "hover:border-yellow-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Saints,
     traits: {
       "Arm Strength": "Compact Drive",
       Accuracy: "Historic Precision",
@@ -1534,12 +1957,7 @@ const INITIAL_QB_POOL = [
     team: "Houston Oilers",
     rarity: "legend",
     archetype: "Deep Ball Artist",
-    teamColors: {
-      primary: "from-sky-600/30 to-red-400/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Titans,
     traits: {
       "Arm Strength": "Deep Launch",
       Accuracy: "Smooth Spiral",
@@ -1562,12 +1980,7 @@ const INITIAL_QB_POOL = [
     team: "St. Louis Rams",
     rarity: "legend",
     archetype: "Greatest Show on Turf",
-    teamColors: {
-      primary: "from-blue-600/30 to-yellow-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Rams,
     traits: {
       "Arm Strength": "Quick Trigger",
       Accuracy: "Timing Throws",
@@ -1590,12 +2003,7 @@ const INITIAL_QB_POOL = [
     team: "Dallas Cowboys",
     rarity: "legend",
     archetype: "Captain Comeback",
-    teamColors: {
-      primary: "from-blue-700/30 to-slate-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Cowboys,
     traits: {
       "Arm Strength": "Clean Velocity",
       Accuracy: "Clutch Placement",
@@ -1618,12 +2026,7 @@ const INITIAL_QB_POOL = [
     team: "Pittsburgh Steelers",
     rarity: "legend",
     archetype: "Dynasty Champion",
-    teamColors: {
-      primary: "from-yellow-500/30 to-black/20",
-      chip: "text-yellow-100",
-      glow: "border-yellow-400/20 bg-yellow-500/10",
-      button: "hover:border-yellow-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Steelers,
     traits: {
       "Arm Strength": "Deep Bomb",
       Accuracy: "Playoff Precision",
@@ -1646,12 +2049,7 @@ const INITIAL_QB_POOL = [
     team: "Philadelphia Eagles",
     rarity: "legend",
     archetype: "Athletic Revolution",
-    teamColors: {
-      primary: "from-emerald-700/30 to-slate-300/20",
-      chip: "text-emerald-100",
-      glow: "border-emerald-400/20 bg-emerald-500/10",
-      button: "hover:border-emerald-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Eagles,
     traits: {
       "Arm Strength": "Rocket Launch",
       Accuracy: "Deep Arc",
@@ -1670,16 +2068,103 @@ const INITIAL_QB_POOL = [
     },
   },
   {
+    name: "Tyler Shough",
+    team: "New Orleans Saints",
+    rarity: "common",
+    archetype: "Vertical Cannon",
+    teamColors: TEAM_COLOR_PRESETS.Saints,
+    traits: {
+      "Arm Strength": "Deep Cannon",
+      Accuracy: "Intermediate Darts",
+      Mobility: "Pocket Roll",
+      Awareness: "Coverage Scan",
+      "Clutch Gene": "Momentum Throws",
+      Leadership: "Young Captain",
+    },
+    ratings: {
+      "Arm Strength": 93,
+      Accuracy: 86,
+      Mobility: 80,
+      Awareness: 83,
+      "Clutch Gene": 82,
+      Leadership: 84,
+    },
+  },
+  {
+    name: "Cam Ward",
+    team: "Tennessee Titans",
+    rarity: "common",
+    archetype: "Dynamic Playmaker",
+    teamColors: TEAM_COLOR_PRESETS.Titans,
+    traits: {
+      "Arm Strength": "Improvised Cannon",
+      Accuracy: "Off Platform Darts",
+      Mobility: "Escape Creator",
+      Awareness: "Play Designer",
+      "Clutch Gene": "Big Play Spark",
+      Leadership: "Offense Energizer",
+    },
+    ratings: {
+      "Arm Strength": 94,
+      Accuracy: 90,
+      Mobility: 94,
+      Awareness: 90,
+      "Clutch Gene": 91,
+      Leadership: 90,
+    },
+  },
+  {
+    name: "Jaxson Dart",
+    team: "New York Giants",
+    rarity: "common",
+    archetype: "Aggressive Thrower",
+    teamColors: TEAM_COLOR_PRESETS.Giants,
+    traits: {
+      "Arm Strength": "Deep Strike",
+      Accuracy: "Timing Throws",
+      Mobility: "Scramble Threat",
+      Awareness: "Coverage Reader",
+      "Clutch Gene": "Momentum Seeker",
+      Leadership: "Young Leader",
+    },
+    ratings: {
+      "Arm Strength": 91,
+      Accuracy: 87,
+      Mobility: 88,
+      Awareness: 85,
+      "Clutch Gene": 86,
+      Leadership: 86,
+    },
+  },
+  {
+    name: "Shedeur Sanders",
+    team: "Cleveland Browns",
+    rarity: "common",
+    archetype: "Pocket Technician",
+    teamColors: TEAM_COLOR_PRESETS.Browns,
+    traits: {
+      "Arm Strength": "Deep Touch",
+      Accuracy: "Precision Placement",
+      Mobility: "Pocket Escape",
+      Awareness: "Coverage Vision",
+      "Clutch Gene": "Late Drive Throws",
+      Leadership: "Confident Leader",
+    },
+    ratings: {
+      "Arm Strength": 92,
+      Accuracy: 93,
+      Mobility: 88,
+      Awareness: 91,
+      "Clutch Gene": 90,
+      Leadership: 92,
+    },
+  },
+  {
     name: "Cam Newton",
     team: "Carolina Panthers",
     rarity: "legend",
     archetype: "Power Creator",
-    teamColors: {
-      primary: "from-sky-500/30 to-slate-300/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Panthers,
     traits: {
       "Arm Strength": "Rocket Arm",
       Accuracy: "Drive Throws",
@@ -1702,12 +2187,7 @@ const INITIAL_QB_POOL = [
     team: "Indianapolis Colts",
     rarity: "elite",
     archetype: "Complete Competitor",
-    teamColors: {
-      primary: "from-blue-600/30 to-white/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Colts,
     traits: {
       "Arm Strength": "Easy Drive",
       Accuracy: "Layered Placement",
@@ -1730,12 +2210,7 @@ const INITIAL_QB_POOL = [
     team: "Pittsburgh Steelers",
     rarity: "legend",
     archetype: "Backyard Tank",
-    teamColors: {
-      primary: "from-yellow-500/30 to-black/20",
-      chip: "text-yellow-100",
-      glow: "border-yellow-400/20 bg-yellow-500/10",
-      button: "hover:border-yellow-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Steelers,
     traits: {
       "Arm Strength": "Heavy Deep Ball",
       Accuracy: "Cross-Field Strikes",
@@ -1758,12 +2233,7 @@ const INITIAL_QB_POOL = [
     team: "San Diego Chargers",
     rarity: "legend",
     archetype: "Trash-Talking Distributor",
-    teamColors: {
-      primary: "from-sky-500/30 to-yellow-300/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Chargers,
     traits: {
       "Arm Strength": "Whip Release",
       Accuracy: "Timing Throws",
@@ -1786,12 +2256,7 @@ const INITIAL_QB_POOL = [
     team: "Atlanta Falcons",
     rarity: "legend",
     archetype: "Pocket Stabilizer",
-    teamColors: {
-      primary: "from-red-600/30 to-slate-300/20",
-      chip: "text-red-100",
-      glow: "border-red-400/20 bg-red-500/10",
-      button: "hover:border-red-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Falcons,
     traits: {
       "Arm Strength": "Structured Deep Ball",
       Accuracy: "Clean Mechanics",
@@ -1812,14 +2277,9 @@ const INITIAL_QB_POOL = [
   {
     name: "Tony Romo",
     team: "Dallas Cowboys",
-    rarity: "legend",
+    rarity: "elite",
     archetype: "Creative Distributor",
-    teamColors: {
-      primary: "from-blue-700/30 to-slate-300/20",
-      chip: "text-blue-100",
-      glow: "border-blue-400/20 bg-blue-500/10",
-      button: "hover:border-blue-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Cowboys,
     traits: {
       "Arm Strength": "Quick Trigger",
       Accuracy: "Off-Schedule Placement",
@@ -1842,12 +2302,7 @@ const INITIAL_QB_POOL = [
     team: "Tennessee Titans",
     rarity: "legend",
     archetype: "Warrior Dual-Threat",
-    teamColors: {
-      primary: "from-sky-600/30 to-red-400/20",
-      chip: "text-sky-100",
-      glow: "border-sky-400/20 bg-sky-500/10",
-      button: "hover:border-sky-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Titans,
     traits: {
       "Arm Strength": "Drive Velocity",
       Accuracy: "Tough-Window Throws",
@@ -1870,12 +2325,7 @@ const INITIAL_QB_POOL = [
     team: "Minnesota Vikings",
     rarity: "legend",
     archetype: "Power Cannon",
-    teamColors: {
-      primary: "from-purple-600/30 to-yellow-300/20",
-      chip: "text-purple-100",
-      glow: "border-purple-400/20 bg-purple-500/10",
-      button: "hover:border-purple-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Vikings,
     traits: {
       "Arm Strength": "Missile Launch",
       Accuracy: "Chunk-Play Placement",
@@ -1898,12 +2348,7 @@ const INITIAL_QB_POOL = [
     team: "Philadelphia Eagles",
     rarity: "elite",
     archetype: "Strong-Arm Scrambler",
-    teamColors: {
-      primary: "from-emerald-700/30 to-slate-300/20",
-      chip: "text-emerald-100",
-      glow: "border-emerald-400/20 bg-emerald-500/10",
-      button: "hover:border-emerald-300/30",
-    },
+    teamColors: TEAM_COLOR_PRESETS.Eagles,
     traits: {
       "Arm Strength": "Drive Power",
       Accuracy: "Move-Throw Placement",
@@ -2096,45 +2541,77 @@ function PlayerBuild({
   attributes,
   onNameChange,
 }) {
+  const rarityOverlay =
+    player.rarity === "legend"
+      ? "opacity-45"
+      : player.rarity === "elite"
+      ? "opacity-35"
+      : player.rarity === "rare"
+      ? "opacity-25"
+      : "opacity-15";
+  const rarityClass =
+    player.rarity === "legend"
+      ? "rarity-glow rarity-legend"
+      : player.rarity === "elite"
+      ? "rarity-glow rarity-elite"
+      : player.rarity === "rare"
+      ? "rarity-glow rarity-rare"
+      : "";
   return (
     <div
       className={`min-h-[620px] rounded-3xl border border-white/10 bg-slate-950/50 p-5 shadow-2xl backdrop-blur-md transition ${
         active ? "ring-2 ring-offset-0" : ""
       } ${active ? player.ring : ""}`}
     >
-      <div className={`rounded-2xl bg-gradient-to-br ${player.accent} p-[1px]`}>
-        <div className="rounded-2xl bg-slate-950/90 p-4">
-          <div className="flex items-start justify-between gap-3">
-            <div>
-              <div className="text-[11px] uppercase tracking-[0.26em] text-slate-400">
-                {player.label}
-              </div>
-              <input
-                value={player.displayName || ""}
-                onChange={(e) => onNameChange(playerIndex, e.target.value)}
-                placeholder={player.label}
-                className="mt-2 w-full rounded-2xl border border-white/10 bg-slate-950/60 px-3 py-2 text-2xl font-black text-white outline-none placeholder:text-slate-500 focus:border-cyan-300/40"
-              />
-            </div>
-            {active ? (
-              <div className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-200">
-                On the clock
-              </div>
-            ) : (
-              <div className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
-                Waiting
-              </div>
-            )}
-          </div>
+      <div
+        className={`rounded-2xl bg-gradient-to-br ${player.accent} p-[1px] ${rarityClass}`}
+      >
+        <div className="relative overflow-hidden rounded-2xl bg-slate-950/90 p-4">
+          <div
+            className={`absolute inset-0 bg-gradient-to-br ${player.accent} ${
+              player.rarity === "legend"
+                ? "opacity-45"
+                : player.rarity === "elite"
+                ? "opacity-35"
+                : player.rarity === "rare"
+                ? "opacity-25"
+                : "opacity-15"
+            }`}
+          />
 
-          <div className="mt-3 grid gap-3 sm:grid-cols-2">
-            {attributes.map((attribute, i) => (
-              <BuildSlot
-                key={attribute}
-                pick={player.picks[i]}
-                attribute={attribute}
-              />
-            ))}
+          <div className="relative z-10">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <div className="text-[11px] uppercase tracking-[0.26em] text-slate-400">
+                  {player.label}
+                </div>
+                <input
+                  value={player.displayName || ""}
+                  onChange={(e) => onNameChange(playerIndex, e.target.value)}
+                  placeholder={player.label}
+                  className="mt-2 w-full rounded-2xl border border-white/10 bg-slate-950/60 px-3 py-2 text-2xl font-black text-white outline-none placeholder:text-slate-500 focus:border-cyan-300/40"
+                />
+              </div>
+              {active ? (
+                <div className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-200">
+                  On the clock
+                </div>
+              ) : (
+                <div className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+                  Waiting
+                </div>
+              )}
+            </div>
+
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              {attributes.map((attribute, i) => (
+                <BuildSlot
+                  key={attribute}
+                  pick={player.picks[i]}
+                  attribute={attribute}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -2293,6 +2770,7 @@ function LandingPage({
 
 function GameplayScreen({
   game,
+  qbPool,
   onPick,
   onReroll,
   onRollSpecific,
@@ -2304,6 +2782,51 @@ function GameplayScreen({
   attributes,
 }) {
   const { currentTurn, players, revealedQB, round, recentQBs, finished } = game;
+  const [qbSearch, setQbSearch] = useState("");
+  const [highlightedIndex, setHighlightedIndex] = useState(-1);
+  const handleSearchKeyDown = (e) => {
+    if (!qbSearch.trim() || filteredQBs.length === 0) return;
+
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setHighlightedIndex((prev) =>
+        prev < filteredQBs.length - 1 ? prev + 1 : 0
+      );
+    }
+
+    if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setHighlightedIndex((prev) =>
+        prev > 0 ? prev - 1 : filteredQBs.length - 1
+      );
+    }
+
+    if (e.key === "Enter") {
+      e.preventDefault();
+
+      const selectedQB = filteredQBs[highlightedIndex];
+      if (!selectedQB) return;
+
+      onRollSpecific(selectedQB);
+      setQbSearch("");
+      setHighlightedIndex(-1);
+    }
+
+    if (e.key === "Escape") {
+      e.preventDefault();
+      setQbSearch("");
+      setHighlightedIndex(-1);
+    }
+  };
+
+  const filteredQBs = useMemo(() => {
+    const search = qbSearch.toLowerCase().trim();
+    if (!search) return [];
+
+    return qbPool
+      .filter((qb) => qb.name.toLowerCase().includes(search))
+      .slice(0, 8);
+  }, [qbSearch, qbPool]);
 
   const activePlayer = players[currentTurn - 1];
   const totalSelections = players.reduce(
@@ -2427,12 +2950,47 @@ function GameplayScreen({
                     </button>
                   </div>
 
-                  <button
-                    onClick={onRollSpecific}
-                    className="text-[2px] uppercase tracking-[0.18em] text-slate-500 hover:text-cyan-300"
-                  >
-                    Roll specific QB
-                  </button>
+                  <div className="relative w-full max-w-xs">
+                    <input
+                      type="text"
+                      value={qbSearch}
+                      onChange={(e) => setQbSearch(e.target.value)}
+                      onKeyDown={handleSearchKeyDown}
+                      placeholder="Search player name..."
+                      className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-cyan-400/40 focus:outline-none"
+                    />
+
+                    {qbSearch.trim() && (
+                      <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-64 overflow-y-auto rounded-2xl border border-white/10 bg-slate-950/95 shadow-2xl">
+                        {filteredQBs.length > 0 ? (
+                          filteredQBs.map((qb, index) => (
+                            <button
+                              key={`${qb.name}-${qb.team}`}
+                              onClick={() => {
+                                onRollSpecific(qb);
+                                setQbSearch("");
+                                setHighlightedIndex(-1);
+                              }}
+                              className={`flex w-full items-center justify-between border-b border-white/5 px-4 py-3 text-left text-sm last:border-b-0 ${
+                                index === highlightedIndex
+                                  ? "bg-cyan-500/20 text-white"
+                                  : "text-slate-200 hover:bg-white/5"
+                              }`}
+                            >
+                              <span className="font-medium">{qb.name}</span>
+                              <span className="text-xs text-slate-400">
+                                {qb.team}
+                              </span>
+                            </button>
+                          ))
+                        ) : (
+                          <div className="px-4 py-3 text-sm text-slate-400">
+                            No matching QB found
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
                 </div>
               )}
             </div>
@@ -3284,26 +3842,16 @@ export default function NflQbDraftGamePrototype() {
       };
     });
   };
-  const rollSpecificQB = () => {
-    const input = window.prompt("Enter the exact QB name:");
-    if (!input) return;
-
-    const match = qbPool.find(
-      (qb) => qb.name.toLowerCase().trim() === input.toLowerCase().trim()
-    );
-
-    if (!match) {
-      window.alert("QB not found in the current pool.");
-      return;
-    }
+  const rollSpecificQB = (selectedQB) => {
+    if (!selectedQB) return;
 
     setGame((prev) => {
       if (prev.finished) return prev;
 
       return {
         ...prev,
-        revealedQB: match,
-        recentQBs: [match, ...prev.recentQBs].slice(0, 6),
+        revealedQB: selectedQB,
+        recentQBs: [selectedQB, ...prev.recentQBs].slice(0, 6),
       };
     });
   };
@@ -3395,6 +3943,7 @@ export default function NflQbDraftGamePrototype() {
       ) : screen === "game" ? (
         <GameplayScreen
           game={game}
+          qbPool={qbPool}
           onPick={pickTrait}
           onReroll={rerollQB}
           onRollSpecific={rollSpecificQB}
